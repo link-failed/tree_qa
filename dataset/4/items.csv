@@ -1,0 +1,26 @@
+item_id,transaction_id,product_name,unit_price,quantity
+I001,T1001,Laptop,899.99,1
+I002,T1001,Mouse,29.99,2
+I003,T1002,Keyboard,89.99,1
+I004,T1003,Monitor,234.56,1
+I005,T1004,USB Drive,22.99,2
+I006,T1005,Printer,299.99,1
+I007,T1006,Gaming Console,499.99,1
+I008,T1007,Headphones,129.99,1
+I009,T1008,Smart TV,799.99,1
+I010,T1009,Tablet,399.99,1
+I011,T1010,Camera,599.99,1
+I012,T1011,Smartwatch,299.99,1
+I013,T1012,Speaker System,399.99,1
+I014,T1013,External HDD,149.99,2
+I015,T1014,Gaming Mouse,79.99,1
+I016,T1015,Mechanical Keyboard,199.99,1
+I017,T1016,Graphics Card,899.99,1
+I018,T1017,RAM Kit,129.99,2
+I019,T1018,SSD Drive,159.99,1
+I020,T1019,Wireless Router,89.99,1
+I021,T1020,Gaming Chair,299.99,1
+I022,T1001,HDMI Cable,19.99,2
+I023,T1003,Webcam,69.99,1
+I024,T1005,Phone Case,29.99,3
+I025,T1007,Screen Protector,15.99,2

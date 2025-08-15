@@ -1,0 +1,25 @@
+{
+    "customers": [
+        {
+            "customer_name": "Jon Smith",
+            "age": 35,
+            "email": "john.smith@email.com",
+            "zip_code": "12345",
+            "preferences": ["Electronics", "Gaming"]
+        },
+        {
+            "customer_name": "Mary E Johnson",
+            "age": 42,
+            "email": "mary.johnson@email.com",
+            "zip_code": "23456",
+            "preferences": ["Computers", "Accessories"]
+        },
+        {
+            "customer_name": "P. Williams",
+            "age": 28,
+            "email": "p.williams@email.com",
+            "zip_code": "34567",
+            "preferences": ["Gaming", "Peripherals"]
+        }
+    ]
+}

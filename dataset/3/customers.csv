@@ -1,0 +1,6 @@
+customer_id,full_name,email,membership_tier,zip_code,signup_date
+C101,John Smith,john.smith@email.com,Gold,10001,2024-01-01
+C102,Emily Brown,emily.b@email.com,Silver,90210,2024-02-15
+C103,Michael Wong,m.wong@email.com,Platinum,60601,2023-12-01
+C104,Sarah Johnson,sarah.j@email.com,Bronze,33101,2024-03-01
+C105,David Miller,d.miller@email.com,Gold,94105,2024-01-15

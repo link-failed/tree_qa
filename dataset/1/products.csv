@@ -1,0 +1,11 @@
+product_id,product_name,category,brand,supplier_id,cost_price,selling_price,stock_quantity,weight_kg,dimensions_cm,warranty_months
+LAPTOP-001,UltraBook Pro 13,Electronics,TechCorp,SUP-001,250.00,299.99,45,1.2,30x20x1.5,24
+LAPTOP-002,Gaming Laptop X1,Electronics,GameTech,SUP-002,799.99,999.98,12,2.8,35x25x3.0,36
+MOUSE-001,Wireless Optical Mouse,Electronics,TechCorp,SUP-001,15.00,29.99,150,0.1,10x6x3,12
+KEYBOARD-001,Mechanical Keyboard RGB,Electronics,KeyMaster,SUP-003,20.00,29.99,85,0.8,45x15x3,18
+MONITOR-001,4K Ultra HD Monitor 27,Electronics,ViewTech,SUP-004,299.99,374.99,25,5.2,61x36x8,24
+HEADPHONES-001,Noise Cancelling Headphones,Electronics,AudioMax,SUP-005,120.00,199.99,60,0.3,20x18x8,12
+DESK-001,Ergonomic Standing Desk,Furniture,OfficeWorks,SUP-006,350.00,599.99,8,45.0,120x80x75,60
+CHAIR-001,Executive Office Chair,Furniture,ComfortSeating,SUP-007,180.00,399.99,15,22.5,65x65x120,36
+WEBCAM-001,HD Webcam 1080p,Electronics,TechCorp,SUP-001,45.00,79.99,95,0.2,8x5x5,12
+TABLET-001,10-inch Android Tablet,Electronics,TabletPro,SUP-008,200.00,349.99,30,0.5,25x17x0.8,24

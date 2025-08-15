@@ -1,0 +1,16 @@
+medication_code,name,unit_cost,daily_doses,category,manufacturer,stock_level
+M101,Antibiotics A,150.00,2,Antibiotics,PharmaCorp,500
+M102,Pain Relief B,100.00,3,Analgesics,MediPharm,750
+M103,Antihistamine C,250.00,1,Antihistamines,HealthCare Inc,300
+M104,Anti-inflammatory D,175.00,2,Anti-inflammatory,PharmaCorp,450
+M105,Steroid E,200.00,1,Steroids,MediPharm,200
+M106,Antiviral F,300.00,2,Antivirals,HealthCare Inc,150
+M107,Blood Pressure Med G,225.00,1,Cardiovascular,PharmaCorp,400
+M108,Diabetes Med H,275.00,2,Diabetes,MediPharm,350
+M109,Anticoagulant I,195.00,1,Blood Thinners,HealthCare Inc,250
+M110,Antidepressant J,165.00,1,Mental Health,PharmaCorp,600
+M111,Thyroid Med K,185.00,1,Hormones,MediPharm,400
+M112,Asthma Inhaler L,210.00,3,Respiratory,HealthCare Inc,300
+M113,Antibiotic M,145.00,2,Antibiotics,PharmaCorp,550
+M114,Pain Relief N,95.00,4,Analgesics,MediPharm,800
+M115,Antihistamine O,245.00,1,Antihistamines,HealthCare Inc,350

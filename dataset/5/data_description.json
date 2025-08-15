@@ -1,0 +1,99 @@
+{
+    "patients.csv": {
+        "description": "Patient admission and basic medical information",
+        "columns": {
+            "patient_id": {
+                "data_type": "string",
+                "data_sample": ["P001", "P002", "P003"]
+            },
+            "name": {
+                "data_type": "string",
+                "data_sample": ["Sarah Brown", "Michael Chen", "Emily White"]
+            },
+            "admission_date": {
+                "data_type": "string",
+                "data_sample": ["2025-07-01", "2025-07-02", "2025-07-03"]
+            },
+            "diagnosis_code": {
+                "data_type": "string",
+                "data_sample": ["ICD-10-001", "ICD-10-002", "ICD-10-003"]
+            },
+            "ward_number": {
+                "data_type": "string",
+                "data_sample": ["W101", "W102", "W103"]
+            },
+            "age": {
+                "data_type": "string",
+                "data_sample": ["45", "32", "28"]
+            },
+            "blood_type": {
+                "data_type": "string",
+                "data_sample": ["A+", "O+", "B-"]
+            }
+        }
+    },
+    "medications.csv": {
+        "description": "Medication inventory and dosage information",
+        "columns": {
+            "medication_code": {
+                "data_type": "string",
+                "data_sample": ["M101", "M102", "M103"]
+            },
+            "name": {
+                "data_type": "string",
+                "data_sample": ["Antibiotics A", "Pain Relief B", "Antihistamine C"]
+            },
+            "unit_cost": {
+                "data_type": "string",
+                "data_sample": ["150.00", "100.00", "250.00"]
+            },
+            "daily_doses": {
+                "data_type": "string",
+                "data_sample": ["2", "3", "1"]
+            },
+            "category": {
+                "data_type": "string",
+                "data_sample": ["Antibiotics", "Analgesics", "Antihistamines"]
+            },
+            "manufacturer": {
+                "data_type": "string",
+                "data_sample": ["PharmaCorp", "MediPharm", "HealthCare Inc"]
+            },
+            "stock_level": {
+                "data_type": "string",
+                "data_sample": ["500", "750", "300"]
+            }
+        }
+    },
+    "treatments.json": {
+        "description": "Patient treatment plans and associated medications",
+        "columns": {
+            "treatments": {
+                "data_type": "list of objects",
+                "data_sample": [{
+                    "treatment_id": "string",
+                    "patient_id": "string",
+                    "medication_codes": "list of strings",
+                    "duration_days": "integer",
+                    "total_cost": "float",
+                    "treating_doctor": "string"
+                }]
+            }
+        }
+    },
+    "insurance_claims.json": {
+        "description": "Insurance claim information for patient treatments",
+        "columns": {
+            "claims": {
+                "data_type": "list of objects",
+                "data_sample": [{
+                    "claim_id": "string",
+                    "patient_name": "string",
+                    "insurance_id": "string",
+                    "amount_claimed": "float",
+                    "status": "string"
+                }]
+            }
+        }
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "claims": [
+        {
+            "claim_id": "C001",
+            "patient_name": "S. Brown",
+            "insurance_id": "INS123",
+            "amount_claimed": 1250.00,
+            "status": "approved"
+        },
+        {
+            "claim_id": "C002",
+            "patient_name": "Michael C.",
+            "insurance_id": "INS456",
+            "amount_claimed": 750.00,
+            "status": "pending"
+        },
+        {
+            "claim_id": "C003",
+            "patient_name": "Emily White-Smith",
+            "insurance_id": "INS789",
+            "amount_claimed": 1750.00,
+            "status": "approved"
+        }
+    ]
+}

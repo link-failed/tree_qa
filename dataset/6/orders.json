@@ -1,0 +1,98 @@
+{
+    "orders": [
+        {
+            "order_id": "O1001",
+            "customer_id": "CUS123",
+            "order_date": "2025-08-10",
+            "items": [
+                {"sku": "SKU001", "quantity": 2},
+                {"sku": "SKU002", "quantity": 1}
+            ],
+            "total_value": 159.97,
+            "payment_method": "credit_card",
+            "shipping_priority": "standard"
+        },
+        {
+            "order_id": "O1002",
+            "customer_id": "CUS456",
+            "order_date": "2025-08-11",
+            "items": [
+                {"sku": "SKU003", "quantity": 1}
+            ],
+            "total_value": 299.99,
+            "payment_method": "paypal",
+            "shipping_priority": "express"
+        },
+        {
+            "order_id": "O1003",
+            "customer_id": "CUS789",
+            "order_date": "2025-08-11",
+            "items": [
+                {"sku": "SKU004", "quantity": 3},
+                {"sku": "SKU005", "quantity": 2}
+            ],
+            "total_value": 459.95,
+            "payment_method": "credit_card",
+            "shipping_priority": "standard"
+        },
+        {
+            "order_id": "O1004",
+            "customer_id": "CUS101",
+            "order_date": "2025-08-12",
+            "items": [
+                {"sku": "SKU006", "quantity": 1},
+                {"sku": "SKU007", "quantity": 4}
+            ],
+            "total_value": 599.96,
+            "payment_method": "debit_card",
+            "shipping_priority": "express"
+        },
+        {
+            "order_id": "O1005",
+            "customer_id": "CUS202",
+            "order_date": "2025-08-12",
+            "items": [
+                {"sku": "SKU008", "quantity": 2}
+            ],
+            "total_value": 199.98,
+            "payment_method": "paypal",
+            "shipping_priority": "standard"
+        },
+        {
+            "order_id": "O1006",
+            "customer_id": "CUS303",
+            "order_date": "2025-08-13",
+            "items": [
+                {"sku": "SKU009", "quantity": 1},
+                {"sku": "SKU010", "quantity": 1},
+                {"sku": "SKU011", "quantity": 2}
+            ],
+            "total_value": 849.97,
+            "payment_method": "credit_card",
+            "shipping_priority": "next_day"
+        },
+        {
+            "order_id": "O1007",
+            "customer_id": "CUS404",
+            "order_date": "2025-08-13",
+            "items": [
+                {"sku": "SKU012", "quantity": 3}
+            ],
+            "total_value": 329.97,
+            "payment_method": "debit_card",
+            "shipping_priority": "standard"
+        },
+        {
+            "order_id": "O1008",
+            "customer_id": "CUS505",
+            "order_date": "2025-08-14",
+            "items": [
+                {"sku": "SKU013", "quantity": 1},
+                {"sku": "SKU014", "quantity": 2}
+            ],
+            "total_value": 429.98,
+            "payment_method": "paypal",
+            "shipping_priority": "express"
+        }
+    ]
+}

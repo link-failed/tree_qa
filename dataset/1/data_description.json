@@ -1,0 +1,239 @@
+{
+    "customers.csv": {
+        "description": "Contains customer information including personal details, contact information, and purchase history",
+        "columns": {
+            "customer_id": {
+                "data_type": "string",
+                "data_sample": ["1", "2", "3"]
+            },
+            "first_name": {
+                "data_type": "string",
+                "data_sample": ["John", "Maria", "David"]
+            },
+            "last_name": {
+                "data_type": "string",
+                "data_sample": ["Smith", "Garcia", "Johnson"]
+            },
+            "email": {
+                "data_type": "string",
+                "data_sample": ["john.smith@email.com", "maria.garcia@email.com", "d.johnson@email.com"]
+            },
+            "phone": {
+                "data_type": "string",
+                "data_sample": ["+1-555-0101", "+1-555-0102", "+44-20-7946-0958"]
+            },
+            "registration_date": {
+                "data_type": "string",
+                "data_sample": ["2023-01-15", "2023-02-20", "2023-01-28"]
+            },
+            "city": {
+                "data_type": "string",
+                "data_sample": ["New York", "Los Angeles", "Chicago"]
+            },
+            "country": {
+                "data_type": "string",
+                "data_sample": ["USA", "UK", "France"]
+            },
+            "total_spent": {
+                "data_type": "string",
+                "data_sample": ["1250.75", "890.50", "2100.25"]
+            }
+        }
+    },
+    "orders.json": {
+        "description": "Contains order information including customer details, items purchased, and shipping information",
+        "columns": {
+            "order_id": {
+                "data_type": "string",
+                "data_sample": ["ORD-2023-001", "ORD-2023-002", "ORD-2023-003"]
+            },
+            "customer_id": {
+                "data_type": "integer",
+                "data_sample": [1, 3, 6]
+            },
+            "order_date": {
+                "data_type": "string",
+                "data_sample": ["2023-03-20", "2023-03-22", "2023-03-25"]
+            },
+            "status": {
+                "data_type": "string",
+                "data_sample": ["completed", "shipped", "processing", "cancelled"]
+            },
+            "total_amount": {
+                "data_type": "float",
+                "data_sample": [299.99, 89.97, 749.98]
+            },
+            "shipping_address": {
+                "data_type": "object",
+                "data_sample": [
+                    {
+                        "street": "123 Main St",
+                        "city": "New York",
+                        "state": "NY",
+                        "zip": "10001",
+                        "country": "USA"
+                    }
+                ]
+            },
+            "items": {
+                "data_type": "array of objects",
+                "data_sample": [
+                    [
+                        {
+                            "product_id": "LAPTOP-001",
+                            "quantity": 1,
+                            "unit_price": 299.99
+                        }
+                    ]
+                ]
+            }
+        }
+    },
+    "products.csv": {
+        "description": "Contains product information including details, pricing, and inventory status",
+        "columns": {
+            "product_id": {
+                "data_type": "string",
+                "data_sample": ["LAPTOP-001", "LAPTOP-002", "MOUSE-001"]
+            },
+            "product_name": {
+                "data_type": "string",
+                "data_sample": ["UltraBook Pro 13", "Gaming Laptop X1", "Wireless Optical Mouse"]
+            },
+            "category": {
+                "data_type": "string",
+                "data_sample": ["Electronics", "Furniture"]
+            },
+            "brand": {
+                "data_type": "string",
+                "data_sample": ["TechCorp", "GameTech", "KeyMaster"]
+            },
+            "supplier_id": {
+                "data_type": "string",
+                "data_sample": ["SUP-001", "SUP-002", "SUP-003"]
+            },
+            "cost_price": {
+                "data_type": "string",
+                "data_sample": ["250.00", "799.99", "15.00"]
+            },
+            "selling_price": {
+                "data_type": "string",
+                "data_sample": ["299.99", "999.98", "29.99"]
+            },
+            "stock_quantity": {
+                "data_type": "string",
+                "data_sample": ["45", "12", "150"]
+            },
+            "weight_kg": {
+                "data_type": "string",
+                "data_sample": ["1.2", "2.8", "0.1"]
+            },
+            "dimensions_cm": {
+                "data_type": "string",
+                "data_sample": ["30x20x1.5", "35x25x3.0", "10x6x3"]
+            },
+            "warranty_months": {
+                "data_type": "string",
+                "data_sample": ["24", "36", "12"]
+            }
+        }
+    },
+    "reviews.csv": {
+        "description": "Contains customer reviews and ratings for products",
+        "columns": {
+            "review_id": {
+                "data_type": "string",
+                "data_sample": ["1", "2", "3"]
+            },
+            "customer_name": {
+                "data_type": "string",
+                "data_sample": ["John Smith", "Maria G", "David J"]
+            },
+            "customer_email": {
+                "data_type": "string",
+                "data_sample": ["john.smith@email.com", "maria.garcia@email.com", "d.johnson@email.com"]
+            },
+            "product_name": {
+                "data_type": "string",
+                "data_sample": ["UltraBook Pro 13", "Wireless Optical Mouse", "Mechanical Keyboard RGB"]
+            },
+            "product_category": {
+                "data_type": "string",
+                "data_sample": ["Electronics", "Furniture"]
+            },
+            "rating": {
+                "data_type": "string",
+                "data_sample": ["5", "4", "3"]
+            },
+            "review_text": {
+                "data_type": "string",
+                "data_sample": ["Excellent laptop! Very fast and lightweight. Perfect for work.", "Good mouse but could be more responsive. Battery life is great."]
+            },
+            "review_date": {
+                "data_type": "string",
+                "data_sample": ["2023-03-25", "2023-03-28", "2023-04-01"]
+            },
+            "verified_purchase": {
+                "data_type": "string",
+                "data_sample": ["true", "false"]
+            },
+            "helpful_votes": {
+                "data_type": "string",
+                "data_sample": ["12", "8", "15"]
+            }
+        }
+    },
+    "suppliers.json": {
+        "description": "Contains supplier information including company details, contact information, and specialties",
+        "columns": {
+            "supplier_id": {
+                "data_type": "string",
+                "data_sample": ["SUP-001", "SUP-002", "SUP-003"]
+            },
+            "company_name": {
+                "data_type": "string",
+                "data_sample": ["TechCorp Solutions", "GameTech Industries", "KeyMaster Ltd"]
+            },
+            "contact_person": {
+                "data_type": "string",
+                "data_sample": ["Alice Johnson", "Robert Chen", "Emma Schmidt"]
+            },
+            "email": {
+                "data_type": "string",
+                "data_sample": ["alice@techcorp.com", "r.chen@gametech.com", "e.schmidt@keymaster.de"]
+            },
+            "phone": {
+                "data_type": "string",
+                "data_sample": ["+1-555-TECH-01", "+86-21-6789-0123", "+49-30-987-6543"]
+            },
+            "address": {
+                "data_type": "object",
+                "data_sample": [
+                    {
+                        "street": "1000 Technology Drive",
+                        "city": "San Jose",
+                        "state": "CA",
+                        "zip": "95110",
+                        "country": "USA"
+                    }
+                ]
+            },
+            "payment_terms": {
+                "data_type": "string",
+                "data_sample": ["Net 30", "Net 45", "Net 60"]
+            },
+            "established_year": {
+                "data_type": "integer",
+                "data_sample": [2015, 2010, 2018]
+            },
+            "rating": {
+                "data_type": "float",
+                "data_sample": [4.8, 4.5, 4.6]
+            },
+            "specialties": {
+                "data_type": "array of strings",
+                "data_sample": [["Electronics", "Computer Hardware"], ["Gaming Hardware", "High-Performance Computing"]]
+            }
+        }
+    }
+}

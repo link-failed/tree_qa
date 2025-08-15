@@ -1,0 +1,106 @@
+[
+  {
+    "order_id": "ORD-2023-001",
+    "customer_id": 1,
+    "order_date": "2023-03-20",
+    "status": "completed",
+    "total_amount": 299.99,
+    "shipping_address": {
+      "street": "123 Main St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "items": [
+      {"product_id": "LAPTOP-001", "quantity": 1, "unit_price": 299.99}
+    ]
+  },
+  {
+    "order_id": "ORD-2023-002",
+    "customer_id": 3,
+    "order_date": "2023-03-22",
+    "status": "shipped",
+    "total_amount": 89.97,
+    "shipping_address": {
+      "street": "456 Oak Ave",
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60601",
+      "country": "USA"
+    },
+    "items": [
+      {"product_id": "MOUSE-001", "quantity": 2, "unit_price": 29.99},
+      {"product_id": "KEYBOARD-001", "quantity": 1, "unit_price": 29.99}
+    ]
+  },
+  {
+    "order_id": "ORD-2023-003",
+    "customer_id": 6,
+    "order_date": "2023-03-25",
+    "status": "processing",
+    "total_amount": 749.98,
+    "shipping_address": {
+      "street": "789 Queen St",
+      "city": "London",
+      "state": "",
+      "zip": "SW1A 1AA",
+      "country": "UK"
+    },
+    "items": [
+      {"product_id": "MONITOR-001", "quantity": 2, "unit_price": 374.99}
+    ]
+  },
+  {
+    "order_id": "ORD-2023-004",
+    "customer_id": 2,
+    "order_date": "2023-03-28",
+    "status": "completed",
+    "total_amount": 199.99,
+    "shipping_address": {
+      "street": "321 Sunset Blvd",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90210",
+      "country": "USA"
+    },
+    "items": [
+      {"product_id": "HEADPHONES-001", "quantity": 1, "unit_price": 199.99}
+    ]
+  },
+  {
+    "order_id": "ORD-2023-005",
+    "customer_id": 9,
+    "order_date": "2023-03-30",
+    "status": "completed",
+    "total_amount": 1599.96,
+    "shipping_address": {
+      "street": "Unter den Linden 1",
+      "city": "Berlin",
+      "state": "",
+      "zip": "10117",
+      "country": "Germany"
+    },
+    "items": [
+      {"product_id": "LAPTOP-001", "quantity": 2, "unit_price": 299.99},
+      {"product_id": "LAPTOP-002", "quantity": 1, "unit_price": 999.98}
+    ]
+  },
+  {
+    "order_id": "ORD-2023-006",
+    "customer_id": 5,
+    "order_date": "2023-04-02",
+    "status": "cancelled",
+    "total_amount": 59.98,
+    "shipping_address": {
+      "street": "555 Desert Rd",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85001",
+      "country": "USA"
+    },
+    "items": [
+      {"product_id": "MOUSE-001", "quantity": 2, "unit_price": 29.99}
+    ]
+  }
+]

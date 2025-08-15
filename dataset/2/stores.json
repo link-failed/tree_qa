@@ -1,0 +1,40 @@
+{
+  "stores": [
+    {
+      "store_id": "ST01",
+      "store_name": "Downtown Market",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "94105"
+      },
+      "size_sqft": 2500,
+      "opening_date": "2020-01-15",
+      "store_type": "premium"
+    },
+    {
+      "store_id": "ST02",
+      "store_name": "Suburban Express",
+      "location": {
+        "city": "San Jose",
+        "state": "CA",
+        "zip": "95112"
+      },
+      "size_sqft": 1800,
+      "opening_date": "2021-03-20",
+      "store_type": "express"
+    },
+    {
+      "store_id": "ST03",
+      "store_name": "Valley Market",
+      "location": {
+        "city": "Mountain View",
+        "state": "CA",
+        "zip": "94041"
+      },
+      "size_sqft": 3000,
+      "opening_date": "2019-11-01",
+      "store_type": "premium"
+    }
+  ]
+}

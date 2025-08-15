@@ -1,0 +1,83 @@
+{
+    "transactions.csv": {
+        "description": "Record of all retail transactions with customer and store information",
+        "columns": {
+            "transaction_id": {
+                "data_type": "string",
+                "data_sample": ["T1001", "T1002", "T1003"]
+            },
+            "customer_id": {
+                "data_type": "string",
+                "data_sample": ["C123", "C456", "C789"]
+            },
+            "transaction_date": {
+                "data_type": "string",
+                "data_sample": ["2025-08-01", "2025-08-02", "2025-08-03"]
+            },
+            "total_amount": {
+                "data_type": "string",
+                "data_sample": ["156.78", "89.99", "234.56"]
+            },
+            "store_id": {
+                "data_type": "string",
+                "data_sample": ["S001", "S002", "S003"]
+            }
+        }
+    },
+    "items.csv": {
+        "description": "Detailed information about items in each transaction",
+        "columns": {
+            "item_id": {
+                "data_type": "string",
+                "data_sample": ["I001", "I002", "I003"]
+            },
+            "transaction_id": {
+                "data_type": "string",
+                "data_sample": ["T1001", "T1002", "T1003"]
+            },
+            "product_name": {
+                "data_type": "string",
+                "data_sample": ["Laptop", "Mouse", "Keyboard"]
+            },
+            "unit_price": {
+                "data_type": "string",
+                "data_sample": ["899.99", "29.99", "89.99"]
+            },
+            "quantity": {
+                "data_type": "string",
+                "data_sample": ["1", "2", "1"]
+            }
+        }
+    },
+    "loyalty_cards.json": {
+        "description": "Customer loyalty program information and points balance",
+        "columns": {
+            "cards": {
+                "data_type": "list of objects",
+                "data_sample": [{
+                    "card_holder_id": "string",
+                    "card_number": "string",
+                    "holder_name": "string",
+                    "points_balance": "integer",
+                    "registration_date": "string",
+                    "tier": "string"
+                }]
+            }
+        }
+    },
+    "customer_demographics.json": {
+        "description": "Detailed customer demographic information and preferences",
+        "columns": {
+            "customers": {
+                "data_type": "list of objects",
+                "data_sample": [{
+                    "customer_name": "string",
+                    "age": "integer",
+                    "email": "string",
+                    "zip_code": "string",
+                    "preferences": "list of strings"
+                }]
+            }
+        }
+    }
+}

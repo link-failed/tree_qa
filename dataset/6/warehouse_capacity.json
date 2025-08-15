@@ -1,0 +1,25 @@
+{
+    "warehouses": [
+        {
+            "warehouse_id": "W001",
+            "total_capacity": 10000,
+            "current_utilization": 7500,
+            "zones": ["A", "B", "C"],
+            "temperature_controlled": true
+        },
+        {
+            "warehouse_id": "W002",
+            "total_capacity": 15000,
+            "current_utilization": 10000,
+            "zones": ["A", "B", "C", "D"],
+            "temperature_controlled": false
+        },
+        {
+            "warehouse_id": "W003",
+            "total_capacity": 8000,
+            "current_utilization": 6000,
+            "zones": ["A", "B"],
+            "temperature_controlled": true
+        }
+    ]
+}

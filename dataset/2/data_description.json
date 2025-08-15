@@ -1,0 +1,210 @@
+{
+    "products.csv": {
+        "description": "Product catalog containing details about all available products including their categories, prices, and specifications",
+        "columns": {
+            "product_id": {
+                "data_type": "string",
+                "data_sample": ["P001", "P002", "P003"]
+            },
+            "product_name": {
+                "data_type": "string",
+                "data_sample": ["Premium Coffee Beans", "Organic Green Tea", "Dark Chocolate Bar"]
+            },
+            "category": {
+                "data_type": "string",
+                "data_sample": ["Beverages", "Confectionery", "Snacks"]
+            },
+            "unit_price": {
+                "data_type": "string",
+                "data_sample": ["15.99", "8.99", "4.99"]
+            },
+            "supplier_id": {
+                "data_type": "string",
+                "data_sample": ["S123", "S456", "S789"]
+            },
+            "weight_kg": {
+                "data_type": "string",
+                "data_sample": ["0.5", "0.2", "0.1"]
+            }
+        }
+    },
+    "sales.json": {
+        "description": "Transaction records of sales including store information, product details, and applied promotions",
+        "columns": {
+            "sales": {
+                "data_type": "array of objects",
+                "data_sample": [{
+                    "sale_id": "string",
+                    "date": "string (YYYY-MM-DD)",
+                    "store_id": "string",
+                    "product_id": "string",
+                    "quantity": "integer",
+                    "unit_price": "float",
+                    "discount_applied": "float",
+                    "promotion_id": "string or null"
+                }],
+                "object_properties": {
+                    "sale_id": {
+                        "data_type": "string",
+                        "data_sample": ["S1001", "S1002", "S1003"]
+                    },
+                    "date": {
+                        "data_type": "string (YYYY-MM-DD)",
+                        "data_sample": ["2025-08-01", "2025-08-02", "2025-08-03"]
+                    },
+                    "store_id": {
+                        "data_type": "string",
+                        "data_sample": ["ST01", "ST02", "ST03"]
+                    },
+                    "product_id": {
+                        "data_type": "string",
+                        "data_sample": ["P001", "P003", "P002"]
+                    },
+                    "quantity": {
+                        "data_type": "integer",
+                        "data_sample": [5, 10, 3]
+                    },
+                    "unit_price": {
+                        "data_type": "float",
+                        "data_sample": [15.99, 4.99, 8.99]
+                    },
+                    "discount_applied": {
+                        "data_type": "float",
+                        "data_sample": [0.0, 0.1, 0.15]
+                    },
+                    "promotion_id": {
+                        "data_type": "string or null",
+                        "data_sample": ["PROMO1", "PROMO2", null]
+                    }
+                }
+            }
+        }
+    },
+    "stores.json": {
+        "description": "Store information including location details, size, and operational characteristics",
+        "columns": {
+            "stores": {
+                "data_type": "array of objects",
+                "data_sample": [{
+                    "store_id": "string",
+                    "store_name": "string",
+                    "location": "object",
+                    "size_sqft": "integer",
+                    "opening_date": "string (YYYY-MM-DD)",
+                    "store_type": "string"
+                }],
+                "object_properties": {
+                    "store_id": {
+                        "data_type": "string",
+                        "data_sample": ["ST01", "ST02", "ST03"]
+                    },
+                    "store_name": {
+                        "data_type": "string",
+                        "data_sample": ["Downtown Market", "Suburban Express", "Valley Market"]
+                    },
+                    "location": {
+                        "data_type": "object",
+                        "data_sample": [{
+                            "city": "San Francisco",
+                            "state": "CA",
+                            "zip": "94105"
+                        }]
+                    },
+                    "size_sqft": {
+                        "data_type": "integer",
+                        "data_sample": [2500, 1800, 3000]
+                    },
+                    "opening_date": {
+                        "data_type": "string (YYYY-MM-DD)",
+                        "data_sample": ["2020-01-15", "2021-03-20", "2019-11-01"]
+                    },
+                    "store_type": {
+                        "data_type": "string",
+                        "data_sample": ["premium", "express"]
+                    }
+                }
+            }
+        }
+    },
+    "inventory.csv": {
+        "description": "Current inventory levels and stock management information for products across different stores",
+        "columns": {
+            "store_id": {
+                "data_type": "string",
+                "data_sample": ["ST01", "ST02", "ST03"]
+            },
+            "product_id": {
+                "data_type": "string",
+                "data_sample": ["P001", "P002", "P003"]
+            },
+            "quantity_in_stock": {
+                "data_type": "string",
+                "data_sample": ["150", "80", "200"]
+            },
+            "reorder_point": {
+                "data_type": "string",
+                "data_sample": ["50", "30", "75"]
+            },
+            "last_restock_date": {
+                "data_type": "string",
+                "data_sample": ["2025-07-30", "2025-07-25", "2025-07-28"]
+            },
+            "storage_location": {
+                "data_type": "string",
+                "data_sample": ["A1-01", "A1-02", "A2-01"]
+            }
+        }
+    },
+    "promotions.json": {
+        "description": "Promotional campaign details including timing, discounts, and eligibility criteria",
+        "columns": {
+            "promotions": {
+                "data_type": "array of objects",
+                "data_sample": [{
+                    "promotion_id": "string",
+                    "description": "string",
+                    "start_date": "string (YYYY-MM-DD)",
+                    "end_date": "string (YYYY-MM-DD)",
+                    "discount_percentage": "integer",
+                    "eligible_categories": "array of strings",
+                    "min_purchase_amount": "float",
+                    "target_stores": "array of strings"
+                }],
+                "object_properties": {
+                    "promotion_id": {
+                        "data_type": "string",
+                        "data_sample": ["PROMO1", "PROMO2", "PROMO3"]
+                    },
+                    "description": {
+                        "data_type": "string",
+                        "data_sample": ["Summer Coffee and Tea Festival", "Sweet Treats Special - Chocolate Bonanza", "Healthy Living - Tea and Snacks Bundle"]
+                    },
+                    "start_date": {
+                        "data_type": "string (YYYY-MM-DD)",
+                        "data_sample": ["2025-08-01", "2025-08-01", "2025-08-03"]
+                    },
+                    "end_date": {
+                        "data_type": "string (YYYY-MM-DD)",
+                        "data_sample": ["2025-08-15", "2025-08-10", "2025-08-20"]
+                    },
+                    "discount_percentage": {
+                        "data_type": "integer",
+                        "data_sample": [15, 10, 20]
+                    },
+                    "eligible_categories": {
+                        "data_type": "array of strings",
+                        "data_sample": [["Beverages"], ["Confectionery"], ["Beverages", "Snacks"]]
+                    },
+                    "min_purchase_amount": {
+                        "data_type": "float",
+                        "data_sample": [30.00, 20.00, 25.00]
+                    },
+                    "target_stores": {
+                        "data_type": "array of strings",
+                        "data_sample": [["ST01", "ST03"], ["ST02"], ["ST01", "ST02", "ST03"]]
+                    }
+                }
+            }
+        }
+    }
+}

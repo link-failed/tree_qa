@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price,supplier_id,weight_kg
+P001,Premium Coffee Beans,Beverages,15.99,S123,0.5
+P002,Organic Green Tea,Beverages,8.99,S123,0.2
+P003,Dark Chocolate Bar,Confectionery,4.99,S456,0.1
+P004,Whole Grain Crackers,Snacks,3.49,S789,0.3
+P005,Artisanal Honey,Condiments,12.99,S234,0.4
+P006,Mixed Nuts Premium,Snacks,9.99,S789,0.25
+P007,Herbal Tea Collection,Beverages,11.99,S123,0.15
+P008,Milk Chocolate Truffles,Confectionery,7.99,S456,0.2
+P009,Sea Salt Chips,Snacks,3.99,S789,0.15
+P010,Natural Maple Syrup,Condiments,14.99,S234,0.5

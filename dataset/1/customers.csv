@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,phone,registration_date,city,country,total_spent
+1,John,Smith,john.smith@email.com,+1-555-0101,2023-01-15,New York,USA,1250.75
+2,Maria,Garcia,maria.garcia@email.com,+1-555-0102,2023-02-20,Los Angeles,USA,890.50
+3,David,Johnson,d.johnson@email.com,+1-555-0103,2023-01-28,Chicago,USA,2100.25
+4,Sarah,Williams,sarah.w@email.com,+1-555-0104,2023-03-10,Houston,USA,750.00
+5,Michael,Brown,mike.brown@email.com,+1-555-0105,2023-02-05,Phoenix,USA,1450.80
+6,Emma,Davis,emma.davis@email.com,+44-20-7946-0958,2023-01-12,London,UK,980.40
+7,James,Miller,j.miller@email.com,+44-20-7946-0959,2023-03-15,Manchester,UK,1650.90
+8,Olivia,Wilson,olivia.wilson@email.com,+33-1-42-86-83-26,2023-02-18,Paris,France,1120.30
+9,William,Moore,w.moore@email.com,+49-30-12345678,2023-01-25,Berlin,Germany,1890.75
+10,Sophia,Taylor,sophia.taylor@email.com,+1-555-0110,2023-03-05,Toronto,Canada,825.60

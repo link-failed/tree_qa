@@ -1,0 +1,13 @@
+review_id,customer_name,customer_email,product_name,product_category,rating,review_text,review_date,verified_purchase,helpful_votes
+1,John Smith,john.smith@email.com,UltraBook Pro 13,Electronics,5,"Excellent laptop! Very fast and lightweight. Perfect for work.",2023-03-25,true,12
+2,Maria G,maria.garcia@email.com,Wireless Optical Mouse,Electronics,4,"Good mouse but could be more responsive. Battery life is great.",2023-03-28,true,8
+3,David J,d.johnson@email.com,Mechanical Keyboard RGB,Electronics,5,"Amazing typing experience! The RGB lighting is beautiful.",2023-04-01,true,15
+4,Sarah W,sarah.w@email.com,Noise Cancelling Headphones,Electronics,4,"Great sound quality but a bit heavy for long sessions.",2023-04-03,true,6
+5,Mike Brown,mike.brown@email.com,4K Ultra HD Monitor 27,Electronics,5,"Crystal clear display! Colors are vibrant and sharp.",2023-04-05,false,9
+6,Emma Davis,emma.davis@email.com,UltraBook Pro 13 inch,Electronics,4,"Good laptop overall but gets warm during heavy use.",2023-04-08,true,7
+7,James Miller,j.miller@email.com,Gaming Laptop X1,Electronics,5,"Perfect for gaming! Runs all my games smoothly.",2023-04-10,true,18
+8,Olivia Wilson,olivia.wilson@email.com,Wireless Mouse,Electronics,3,"Decent mouse but connection drops sometimes.",2023-04-12,true,4
+9,William Moore,w.moore@email.com,HD Webcam 1080p,Electronics,4,"Clear video quality. Easy setup and good value.",2023-04-15,true,11
+10,Sophia Taylor,sophia.taylor@email.com,Executive Office Chair,Furniture,5,"Very comfortable! Great lumbar support for long work days.",2023-04-18,true,13
+11,Anonymous User,guest@example.com,Ultra Book Pro,Electronics,3,"It's okay but not as fast as advertised.",2023-04-20,false,2
+12,Tech Reviewer,reviewer@techblog.com,Gaming Laptop,Electronics,4,"Solid performance for the price point. Recommended.",2023-04-22,false,25

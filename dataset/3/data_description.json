@@ -1,0 +1,130 @@
+{
+    "customers.csv": {
+        "description": "Customer profile information including membership details and contact information",
+        "columns": {
+            "customer_id": {
+                "data_type": "string",
+                "data_sample": ["C101", "C102", "C103"]
+            },
+            "full_name": {
+                "data_type": "string",
+                "data_sample": ["John Smith", "Emily Brown", "Michael Wong"]
+            },
+            "email": {
+                "data_type": "string",
+                "data_sample": ["john.smith@email.com", "emily.b@email.com", "m.wong@email.com"]
+            },
+            "membership_tier": {
+                "data_type": "string",
+                "data_sample": ["Gold", "Silver", "Platinum"]
+            },
+            "zip_code": {
+                "data_type": "string",
+                "data_sample": ["10001", "90210", "60601"]
+            },
+            "signup_date": {
+                "data_type": "string",
+                "data_sample": ["2024-01-01", "2024-02-15", "2023-12-01"]
+            }
+        }
+    },
+    "products.json": {
+        "description": "Product catalog with inventory and pricing information",
+        "columns": {
+            "product_id": {
+                "data_type": "string",
+                "data_sample": ["P001", "P002", "P003"]
+            },
+            "name": {
+                "data_type": "string",
+                "data_sample": ["Wireless Earbuds Pro", "Smart Fitness Watch", "Premium Coffee Maker"]
+            },
+            "category": {
+                "data_type": "string",
+                "data_sample": ["Electronics", "Wearables", "Home Appliances"]
+            },
+            "base_price": {
+                "data_type": "number",
+                "data_sample": [129.99, 199.99, 89.99]
+            },
+            "sku": {
+                "data_type": "string",
+                "data_sample": ["WEP-2023-BLK", "SFW-2023-SLV", "PCM-2023-RED"]
+            },
+            "brand": {
+                "data_type": "string",
+                "data_sample": ["TechSound", "FitTech", "HomeBrew"]
+            },
+            "warehouse_id": {
+                "data_type": "string",
+                "data_sample": ["W001", "W002", "W001"]
+            },
+            "stock_level": {
+                "data_type": "number",
+                "data_sample": [250, 150, 100]
+            }
+        }
+    },
+    "sales.json": {
+        "description": "Sales transaction records with customer purchases and payment details",
+        "columns": {
+            "sale_id": {
+                "data_type": "string",
+                "data_sample": ["S001", "S002", "S003"]
+            },
+            "product_id": {
+                "data_type": "string",
+                "data_sample": ["P001", "P002", "P001"]
+            },
+            "customer_id": {
+                "data_type": "string",
+                "data_sample": ["C103", "C101", "C102"]
+            },
+            "quantity": {
+                "data_type": "number",
+                "data_sample": [2, 1, 3]
+            },
+            "sale_date": {
+                "data_type": "string",
+                "data_sample": ["2025-01-15", "2025-01-16", "2025-01-16"]
+            },
+            "final_price": {
+                "data_type": "number",
+                "data_sample": [249.99, 189.99, 359.99]
+            },
+            "discount_applied": {
+                "data_type": "string",
+                "data_sample": ["NEWYEAR10", "MEMBER5", "BULK15"]
+            },
+            "payment_method": {
+                "data_type": "string",
+                "data_sample": ["credit_card", "paypal", "credit_card"]
+            }
+        }
+    },
+    "warehouses.csv": {
+        "description": "Warehouse locations and operational details including shipping zones and handling fees",
+        "columns": {
+            "warehouse_id": {
+                "data_type": "string",
+                "data_sample": ["W001", "W002", "W003"]
+            },
+            "location": {
+                "data_type": "string",
+                "data_sample": ["New York", "Los Angeles", "Chicago"]
+            },
+            "capacity": {
+                "data_type": "string",
+                "data_sample": ["5000", "4000", "3500"]
+            },
+            "handling_fee": {
+                "data_type": "string",
+                "data_sample": ["2.50", "2.75", "2.25"]
+            },
+            "shipping_zone": {
+                "data_type": "string",
+                "data_sample": ["East", "West", "Central"]
+            }
+        }
+    }
+}

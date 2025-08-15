@@ -1,0 +1,68 @@
+{
+    "cards": [
+        {
+            "card_holder_id": "C123",
+            "card_number": "LC789012",
+            "holder_name": "John Smith",
+            "points_balance": 1500,
+            "registration_date": "2024-01-15",
+            "tier": "Gold"
+        },
+        {
+            "card_holder_id": "C456",
+            "card_number": "LC345678",
+            "holder_name": "Mary Johnson",
+            "points_balance": 2300,
+            "registration_date": "2024-02-20",
+            "tier": "Platinum"
+        },
+        {
+            "card_holder_id": "C789",
+            "card_number": "LC901234",
+            "holder_name": "Peter Williams",
+            "points_balance": 800,
+            "registration_date": "2024-03-10",
+            "tier": "Silver"
+        },
+        {
+            "card_holder_id": "C234",
+            "card_number": "LC567890",
+            "holder_name": "Sarah Davis",
+            "points_balance": 3200,
+            "registration_date": "2024-04-05",
+            "tier": "Platinum"
+        },
+        {
+            "card_holder_id": "C567",
+            "card_number": "LC123456",
+            "holder_name": "Michael Brown",
+            "points_balance": 1800,
+            "registration_date": "2024-05-15",
+            "tier": "Gold"
+        },
+        {
+            "card_holder_id": "C890",
+            "card_number": "LC234567",
+            "holder_name": "Emma Wilson",
+            "points_balance": 950,
+            "registration_date": "2024-06-20",
+            "tier": "Silver"
+        },
+        {
+            "card_holder_id": "C012",
+            "card_number": "LC345678",
+            "holder_name": "David Lee",
+            "points_balance": 2700,
+            "registration_date": "2024-07-01",
+            "tier": "Platinum"
+        },
+        {
+            "card_holder_id": "C345",
+            "card_number": "LC456789",
+            "holder_name": "Lisa Chen",
+            "points_balance": 1600,
+            "registration_date": "2024-07-15",
+            "tier": "Gold"
+        }
+    ]
+}

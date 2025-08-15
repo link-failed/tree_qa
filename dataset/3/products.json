@@ -1,0 +1,44 @@
+{
+    "products": [
+        {
+            "product_id": "P001",
+            "name": "Wireless Earbuds Pro",
+            "category": "Electronics",
+            "base_price": 129.99,
+            "sku": "WEP-2023-BLK",
+            "brand": "TechSound",
+            "warehouse_id": "W001",
+            "stock_level": 250
+        },
+        {
+            "product_id": "P002",
+            "name": "Smart Fitness Watch",
+            "category": "Wearables",
+            "base_price": 199.99,
+            "sku": "SFW-2023-SLV",
+            "brand": "FitTech",
+            "warehouse_id": "W002",
+            "stock_level": 150
+        },
+        {
+            "product_id": "P003",
+            "name": "Premium Coffee Maker",
+            "category": "Home Appliances",
+            "base_price": 89.99,
+            "sku": "PCM-2023-RED",
+            "brand": "HomeBrew",
+            "warehouse_id": "W001",
+            "stock_level": 100
+        },
+        {
+            "product_id": "P004",
+            "name": "Bluetooth Speaker",
+            "category": "Electronics",
+            "base_price": 79.99,
+            "sku": "BTS-2023-BLU",
+            "brand": "TechSound",
+            "warehouse_id": "W003",
+            "stock_level": 200
+        }
+    ]
+}

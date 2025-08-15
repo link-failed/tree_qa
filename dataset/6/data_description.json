@@ -1,0 +1,159 @@
+{
+    "orders.json": {
+        "description": "Customer order details including items and payment information",
+        "columns": {
+            "orders": {
+                "data_type": "list of objects",
+                "data_sample": [{
+                    "order_id": "string",
+                    "customer_id": "string",
+                    "order_date": "string",
+                    "items": "list of objects",
+                    "total_value": "float",
+                    "payment_method": "string",
+                    "shipping_priority": "string"
+                }]
+            }
+        }
+    },
+    "shipments.csv": {
+        "description": "Shipping and delivery tracking information",
+        "columns": {
+            "shipment_id": {
+                "data_type": "string",
+                "data_sample": ["SH001", "SH002", "SH003"]
+            },
+            "order_id": {
+                "data_type": "string",
+                "data_sample": ["O1001", "O1002", "O1003"]
+            },
+            "warehouse_id": {
+                "data_type": "string",
+                "data_sample": ["W001", "W002", "W003"]
+            },
+            "dispatch_date": {
+                "data_type": "string",
+                "data_sample": ["2025-08-11", "2025-08-12", "2025-08-13"]
+            },
+            "estimated_delivery": {
+                "data_type": "string",
+                "data_sample": ["2025-08-13", "2025-08-14", "2025-08-15"]
+            },
+            "status": {
+                "data_type": "string",
+                "data_sample": ["in_transit", "processed", "pending"]
+            },
+            "carrier": {
+                "data_type": "string",
+                "data_sample": ["FedEx", "UPS", "USPS"]
+            },
+            "tracking_number": {
+                "data_type": "string",
+                "data_sample": ["FDX123456789", "UPS987654321", "USP456789123"]
+            },
+            "shipping_cost": {
+                "data_type": "string",
+                "data_sample": ["15.99", "12.50", "8.99"]
+            }
+        }
+    },
+    "inventory.csv": {
+        "description": "Warehouse inventory and stock management information",
+        "columns": {
+            "sku": {
+                "data_type": "string",
+                "data_sample": ["SKU001", "SKU002", "SKU003"]
+            },
+            "warehouse_id": {
+                "data_type": "string",
+                "data_sample": ["W001", "W002", "W003"]
+            },
+            "quantity": {
+                "data_type": "string",
+                "data_sample": ["150", "75", "200"]
+            },
+            "shelf_location": {
+                "data_type": "string",
+                "data_sample": ["A1-23", "B2-15", "C3-42"]
+            },
+            "last_updated": {
+                "data_type": "string",
+                "data_sample": ["2025-08-10", "2025-08-11", "2025-08-12"]
+            },
+            "category": {
+                "data_type": "string",
+                "data_sample": ["Electronics", "Accessories", "Clothing"]
+            },
+            "min_stock_level": {
+                "data_type": "string",
+                "data_sample": ["50", "30", "75"]
+            },
+            "max_stock_level": {
+                "data_type": "string",
+                "data_sample": ["200", "150", "250"]
+            },
+            "reorder_point": {
+                "data_type": "string",
+                "data_sample": ["75", "50", "100"]
+            }
+        }
+    },
+    "warehouse_capacity.json": {
+        "description": "Warehouse capacity and utilization metrics",
+        "columns": {
+            "warehouses": {
+                "data_type": "list of objects",
+                "data_sample": [{
+                    "warehouse_id": "string",
+                    "total_capacity": "integer",
+                    "current_utilization": "integer",
+                    "zones": "list of strings",
+                    "temperature_controlled": "boolean"
+                }]
+            }
+        }
+    },
+    "delivery_zones.json": {
+        "description": "Delivery zone boundaries and service levels",
+        "columns": {
+            "delivery_zones": {
+                "data_type": "list of objects",
+                "data_sample": [{
+                    "zone_id": "string",
+                    "name": "string",
+                    "boundaries": "object",
+                    "service_level": "string"
+                }]
+            }
+        }
+    },
+    "shipping_addresses.csv": {
+        "description": "Customer shipping address information",
+        "columns": {
+            "address_id": {
+                "data_type": "string",
+                "data_sample": ["A001", "A002", "A003"]
+            },
+            "customer_id": {
+                "data_type": "string",
+                "data_sample": ["CUS123", "CUS456", "CUS789"]
+            },
+            "street_address": {
+                "data_type": "string",
+                "data_sample": ["123 Main St", "456 Oak Ave", "789 Pine Rd"]
+            },
+            "city": {
+                "data_type": "string",
+                "data_sample": ["Springfield", "Chicago", "Aurora"]
+            },
+            "state": {
+                "data_type": "string",
+                "data_sample": ["IL", "IL", "IL"]
+            },
+            "zip_code": {
+                "data_type": "string",
+                "data_sample": ["62701", "60601", "60505"]
+            }
+        }
+    }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "supplier_id": "SUP-001",
+    "company_name": "TechCorp Solutions",
+    "contact_person": "Alice Johnson",
+    "email": "alice@techcorp.com",
+    "phone": "+1-555-TECH-01",
+    "address": {
+      "street": "1000 Technology Drive",
+      "city": "San Jose",
+      "state": "CA",
+      "zip": "95110",
+      "country": "USA"
+    },
+    "payment_terms": "Net 30",
+    "established_year": 2015,
+    "rating": 4.8,
+    "specialties": ["Electronics", "Computer Hardware"]
+  },
+  {
+    "supplier_id": "SUP-002",
+    "company_name": "GameTech Industries",
+    "contact_person": "Robert Chen",
+    "email": "r.chen@gametech.com",
+    "phone": "+86-21-6789-0123",
+    "address": {
+      "street": "888 Gaming Plaza",
+      "city": "Shanghai",
+      "state": "",
+      "zip": "200000",
+      "country": "China"
+    },
+    "payment_terms": "Net 45",
+    "established_year": 2010,
+    "rating": 4.5,
+    "specialties": ["Gaming Hardware", "High-Performance Computing"]
+  },
+  {
+    "supplier_id": "SUP-003",
+    "company_name": "KeyMaster Ltd",
+    "contact_person": "Emma Schmidt",
+    "email": "e.schmidt@keymaster.de",
+    "phone": "+49-30-987-6543",
+    "address": {
+      "street": "Keyboard Straße 15",
+      "city": "Berlin",
+      "state": "",
+      "zip": "10115",
+      "country": "Germany"
+    },
+    "payment_terms": "Net 30",
+    "established_year": 2018,
+    "rating": 4.6,
+    "specialties": ["Input Devices", "Mechanical Keyboards"]
+  },
+  {
+    "supplier_id": "SUP-004",
+    "company_name": "ViewTech Displays",
+    "contact_person": "David Park",
+    "email": "d.park@viewtech.kr",
+    "phone": "+82-2-123-4567",
+    "address": {
+      "street": "456 Display Avenue",
+      "city": "Seoul",
+      "state": "",
+      "zip": "04000",
+      "country": "South Korea"
+    },
+    "payment_terms": "Net 30",
+    "established_year": 2012,
+    "rating": 4.7,
+    "specialties": ["Monitors", "Display Technology"]
+  },
+  {
+    "supplier_id": "SUP-005",
+    "company_name": "AudioMax Corporation",
+    "contact_person": "Sarah Williams",
+    "email": "s.williams@audiomax.com",
+    "phone": "+44-20-7890-1234",
+    "address": {
+      "street": "789 Sound Street",
+      "city": "London",
+      "state": "",
+      "zip": "EC1A 1BB",
+      "country": "UK"
+    },
+    "payment_terms": "Net 30",
+    "established_year": 2008,
+    "rating": 4.4,
+    "specialties": ["Audio Equipment", "Headphones"]
+  },
+  {
+    "supplier_id": "SUP-006",
+    "company_name": "OfficeWorks Furniture",
+    "contact_person": "Michael Thompson",
+    "email": "m.thompson@officeworks.ca",
+    "phone": "+1-416-555-0199",
+    "address": {
+      "street": "123 Furniture Lane",
+      "city": "Toronto",
+      "state": "ON",
+      "zip": "M5V 3A1",
+      "country": "Canada"
+    },
+    "payment_terms": "Net 60",
+    "established_year": 2005,
+    "rating": 4.2,
+    "specialties": ["Office Furniture", "Ergonomic Design"]
+  },
+  {
+    "supplier_id": "SUP-007",
+    "company_name": "ComfortSeating Co.",
+    "contact_person": "Lisa Anderson",
+    "email": "l.anderson@comfortseating.com",
+    "phone": "+1-555-CHAIR-1",
+    "address": {
+      "street": "555 Comfort Road",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "zip": "49503",
+      "country": "USA"
+    },
+    "payment_terms": "Net 30",
+    "established_year": 2000,
+    "rating": 4.3,
+    "specialties": ["Office Chairs", "Seating Solutions"]
+  },
+  {
+    "supplier_id": "SUP-008",
+    "company_name": "TabletPro Manufacturing",
+    "contact_person": "Kevin Zhang",
+    "email": "k.zhang@tabletpro.tw",
+    "phone": "+886-2-2345-6789",
+    "address": {
+      "street": "999 Tablet Street",
+      "city": "Taipei",
+      "state": "",
+      "zip": "100",
+      "country": "Taiwan"
+    },
+    "payment_terms": "Net 45",
+    "established_year": 2016,
+    "rating": 4.1,
+    "specialties": ["Tablets", "Mobile Devices"]
+  }
+]

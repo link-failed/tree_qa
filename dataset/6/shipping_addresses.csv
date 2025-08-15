@@ -1,0 +1,6 @@
+address_id,customer_id,street_address,city,state,zip_code
+A001,CUS123,123 Main St,Springfield,IL,62701
+A002,CUS456,456 Oak Ave,Chicago,IL,60601
+A003,CUS789,789 Pine Rd,Aurora,IL,60505
+A004,CUS101,101 Maple Dr,Rockford,IL,61101
+A005,CUS202,202 Cedar Ln,Peoria,IL,61601

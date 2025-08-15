@@ -1,0 +1,5 @@
+warehouse_id,location,capacity,handling_fee,shipping_zone
+W001,New York,5000,2.50,East
+W002,Los Angeles,4000,2.75,West
+W003,Chicago,3500,2.25,Central
+W004,Miami,3000,2.60,South

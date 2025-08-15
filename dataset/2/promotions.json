@@ -1,0 +1,34 @@
+{
+  "promotions": [
+    {
+      "promotion_id": "PROMO1",
+      "description": "Summer Coffee and Tea Festival",
+      "start_date": "2025-08-01",
+      "end_date": "2025-08-15",
+      "discount_percentage": 15,
+      "eligible_categories": ["Beverages"],
+      "min_purchase_amount": 30.00,
+      "target_stores": ["ST01", "ST03"]
+    },
+    {
+      "promotion_id": "PROMO2",
+      "description": "Sweet Treats Special - Chocolate Bonanza",
+      "start_date": "2025-08-01",
+      "end_date": "2025-08-10",
+      "discount_percentage": 10,
+      "eligible_categories": ["Confectionery"],
+      "min_purchase_amount": 20.00,
+      "target_stores": ["ST02"]
+    },
+    {
+      "promotion_id": "PROMO3",
+      "description": "Healthy Living - Tea and Snacks Bundle",
+      "start_date": "2025-08-03",
+      "end_date": "2025-08-20",
+      "discount_percentage": 20,
+      "eligible_categories": ["Beverages", "Snacks"],
+      "min_purchase_amount": 25.00,
+      "target_stores": ["ST01", "ST02", "ST03"]
+    }
+  ]
+}

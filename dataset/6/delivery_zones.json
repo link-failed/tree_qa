@@ -1,0 +1,26 @@
+{
+    "delivery_zones": [
+        {
+            "zone_id": "Z001",
+            "name": "Central Illinois",
+            "boundaries": {
+                "north": "42.5",
+                "south": "39.5",
+                "east": "-88.0",
+                "west": "-90.5"
+            },
+            "service_level": "same_day"
+        },
+        {
+            "zone_id": "Z002",
+            "name": "Chicago Metro",
+            "boundaries": {
+                "north": "42.5",
+                "south": "41.5",
+                "east": "-87.5",
+                "west": "-88.5"
+            },
+            "service_level": "express"
+        }
+    ]
+}
